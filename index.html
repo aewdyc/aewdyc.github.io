@@ -1,0 +1,1375 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>琪棋影视在线观看_琪棋影视官网高清全集_琪棋影视官方正版视频平台</title>
+<meta name="description" content="琪棋影视官方网站，专注原创高清影视内容与创作者社区，汇聚剧集、纪录片、短片与幕后故事，为用户提供正版高清在线观看体验。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2318181b'/%3E%3Cpath d='M24 18l22 14-22 14z' fill='%23e11d48'/%3E%3C/svg%3E">
+<style>
+  :root{
+    --ink:#141417;
+    --ink-2:#2b2b31;
+    --muted:#6b6b74;
+    --line:#e5e5ea;
+    --bg:#ffffff;
+    --soft:#f6f6f8;
+    --red:#e11d48;
+    --red-dark:#b3123a;
+    --radius:14px;
+    --head-h:112px;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:"Helvetica Neue","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.7;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;display:block;}
+  a{color:inherit;text-decoration:none;}
+  button{font-family:inherit;cursor:pointer;}
+  .wrap{width:min(1180px,92vw);margin:0 auto;}
+
+  /* 吸顶公告 + 页头 */
+  .topbar{
+    position:sticky;top:0;z-index:60;
+    background:var(--ink);
+    color:#fff;
+  }
+  .notice{
+    border-bottom:1px solid rgba(255,255,255,.12);
+    font-size:13.5px;
+  }
+  .notice .wrap{
+    display:flex;align-items:center;gap:12px;
+    min-height:42px;padding:6px 0;
+    overflow:hidden;
+  }
+  .notice-tag{
+    flex:0 0 auto;
+    background:var(--red);
+    color:#fff;
+    font-size:11.5px;
+    letter-spacing:.08em;
+    padding:2px 8px;
+    border-radius:4px;
+    font-weight:700;
+  }
+  .notice-track{
+    flex:1 1 auto;
+    min-width:0;
+    white-space:nowrap;
+    overflow:hidden;
+    text-overflow:ellipsis;
+    color:#d8d8de;
+  }
+  .notice-track b{color:#fff;}
+  .notice-date{flex:0 0 auto;color:#8d8d97;font-size:12.5px;}
+
+  .header-inner{
+    display:flex;align-items:center;gap:26px;
+    min-height:70px;
+  }
+  .brand{
+    display:flex;align-items:center;gap:10px;
+    font-size:20px;font-weight:800;letter-spacing:.02em;color:#fff;
+    flex:0 0 auto;
+  }
+  .brand-mark{
+    width:34px;height:34px;border-radius:9px;
+    background:linear-gradient(135deg,#e11d48,#7f1027);
+    display:grid;place-items:center;
+  }
+  .brand-mark svg{width:16px;height:16px;}
+  .brand small{
+    font-size:11px;font-weight:500;color:#9a9aa4;letter-spacing:.14em;display:block;line-height:1.2;
+  }
+  .nav{
+    display:flex;gap:22px;font-size:14.5px;flex:1 1 auto;
+  }
+  .nav a{color:#cfcfd6;padding:6px 0;position:relative;white-space:nowrap;}
+  .nav a:hover{color:#fff;}
+  .nav a::after{
+    content:"";position:absolute;left:0;bottom:0;height:2px;width:0;background:var(--red);transition:width .25s;
+  }
+  .nav a:hover::after{width:100%;}
+  .head-tools{display:flex;align-items:center;gap:10px;flex:0 0 auto;}
+  .search{
+    display:flex;align-items:center;
+    background:rgba(255,255,255,.08);
+    border:1px solid rgba(255,255,255,.16);
+    border-radius:999px;
+    padding:5px 6px 5px 14px;
+    gap:6px;
+  }
+  .search input{
+    background:none;border:none;outline:none;color:#fff;font-size:13.5px;width:132px;
+  }
+  .search input::placeholder{color:#8f8f99;}
+  .search button{
+    border:none;background:var(--red);color:#fff;border-radius:999px;
+    font-size:12.5px;padding:5px 12px;font-weight:600;
+  }
+  .btn-ghost{
+    border:1px solid rgba(255,255,255,.24);background:none;color:#fff;
+    border-radius:999px;padding:7px 16px;font-size:13.5px;font-weight:600;
+  }
+  .btn-ghost:hover{border-color:#fff;}
+  .burger{
+    display:none;background:none;border:1px solid rgba(255,255,255,.24);
+    color:#fff;border-radius:8px;width:38px;height:34px;font-size:16px;
+  }
+  .mobile-nav{display:none;background:var(--ink-2);border-top:1px solid rgba(255,255,255,.1);}
+  .mobile-nav.open{display:block;}
+  .mobile-nav a{
+    display:block;color:#d8d8de;font-size:14.5px;
+    padding:12px 0;border-bottom:1px solid rgba(255,255,255,.07);
+  }
+  .mobile-nav a:last-child{border-bottom:none;}
+
+  /* 搜索反馈 */
+  .search-feedback{
+    position:fixed;left:50%;top:calc(var(--head-h) + 16px);transform:translateX(-50%);
+    background:var(--ink);color:#fff;font-size:13.5px;
+    padding:10px 18px;border-radius:999px;z-index:80;
+    box-shadow:0 10px 30px rgba(0,0,0,.25);
+    opacity:0;pointer-events:none;transition:opacity .25s;
+    max-width:88vw;text-align:center;
+  }
+  .search-feedback.show{opacity:1;}
+
+  /* 首屏：全幅主视觉背景 + 浮动文字 */
+  .hero{
+    position:relative;
+    background:#0d0d10;
+    color:#fff;
+    overflow:hidden;
+  }
+  .hero-bg{
+    position:absolute;inset:0;
+    width:100%;height:100%;
+    object-fit:cover;
+    opacity:.55;
+  }
+  .hero-veil{
+    position:absolute;inset:0;
+    background:
+      radial-gradient(80% 80% at 82% 20%,rgba(225,29,72,.35),transparent 60%),
+      linear-gradient(90deg,rgba(9,9,12,.94) 0%,rgba(9,9,12,.72) 46%,rgba(9,9,12,.18) 100%);
+  }
+  .hero .wrap{position:relative;z-index:2;padding:64px 0 58px;}
+  .hero-kicker{
+    display:inline-flex;align-items:center;gap:8px;
+    font-size:12.5px;letter-spacing:.16em;color:#ffb3c4;
+    border:1px solid rgba(255,179,196,.35);
+    padding:5px 12px;border-radius:999px;margin-bottom:22px;
+  }
+  .hero-kicker i{width:6px;height:6px;border-radius:50%;background:var(--red);display:inline-block;}
+  .hero h1{
+    font-size:clamp(30px,4.6vw,56px);
+    line-height:1.12;margin:0 0 18px;font-weight:800;letter-spacing:.01em;
+    max-width:16em;
+  }
+  .hero h1 .accent{color:#ff4d6d;}
+  .hero-lead{
+    max-width:640px;color:#cfcfd8;font-size:15.5px;margin:0 0 16px;
+  }
+  .hero-intro{
+    max-width:700px;color:#adadb8;font-size:14px;margin:0 0 28px;
+    border-left:2px solid var(--red);padding-left:14px;
+  }
+  .hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:34px;}
+  .btn-primary{
+    background:var(--red);color:#fff;border:none;border-radius:999px;
+    padding:12px 26px;font-size:14.5px;font-weight:700;
+    box-shadow:0 10px 26px rgba(225,29,72,.35);
+    transition:transform .2s,background .2s;
+  }
+  .btn-primary:hover{background:var(--red-dark);transform:translateY(-2px);}
+  .btn-line{
+    background:none;color:#fff;border:1px solid rgba(255,255,255,.32);
+    border-radius:999px;padding:12px 24px;font-size:14.5px;font-weight:600;
+    transition:border-color .2s,background .2s;
+  }
+  .btn-line:hover{border-color:#fff;background:rgba(255,255,255,.06);}
+  .hero-stats{
+    display:grid;grid-template-columns:repeat(3,minmax(0,1fr));
+    gap:18px;max-width:660px;
+    border-top:1px solid rgba(255,255,255,.14);padding-top:24px;
+  }
+  .hero-stats .num{
+    font-size:clamp(22px,2.6vw,32px);font-weight:800;color:#fff;line-height:1.1;
+  }
+  .hero-stats .num span{font-size:14px;color:#ff8fa3;margin-left:4px;font-weight:600;}
+  .hero-stats .lab{font-size:12.5px;color:#9a9aa6;margin-top:4px;letter-spacing:.04em;}
+
+  /* 通用 section */
+  section{scroll-margin-top:calc(var(--head-h) + 12px);}
+  .sec{padding:62px 0;}
+  .sec-soft{background:var(--soft);}
+  .sec-head{
+    display:flex;align-items:flex-end;justify-content:space-between;
+    gap:20px;margin-bottom:30px;flex-wrap:wrap;
+  }
+  .sec-head h2{
+    font-size:clamp(22px,2.6vw,30px);margin:0;font-weight:800;letter-spacing:.01em;
+    position:relative;padding-left:14px;line-height:1.25;
+  }
+  .sec-head h2::before{
+    content:"";position:absolute;left:0;top:6px;bottom:6px;width:4px;
+    border-radius:2px;background:var(--red);
+  }
+  .sec-sub{color:var(--muted);font-size:13.5px;max-width:520px;margin:0;}
+
+  /* 焦点内容：一幅重点大图 + 文字列表 */
+  .focus-grid{
+    display:grid;grid-template-columns:1.25fr 1fr;gap:28px;align-items:start;
+  }
+  .focus-main{
+    border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+    background:#fff;transition:transform .25s,box-shadow .25s;
+  }
+  .focus-main:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(20,20,23,.1);}
+  .focus-figure{position:relative;aspect-ratio:16/9;overflow:hidden;background:#111;}
+  .focus-figure img{width:100%;height:100%;object-fit:cover;}
+  .play-badge{
+    position:absolute;left:16px;bottom:16px;
+    display:inline-flex;align-items:center;gap:7px;
+    background:rgba(20,20,23,.78);color:#fff;font-size:12.5px;
+    padding:5px 12px;border-radius:999px;backdrop-filter:blur(6px);
+  }
+  .focus-body{padding:20px 22px 22px;}
+  .tag-row{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px;}
+  .tag{
+    font-size:12px;color:var(--red);background:rgba(225,29,72,.08);
+    padding:3px 10px;border-radius:999px;font-weight:600;white-space:nowrap;
+  }
+  .focus-body h3{margin:0 0 10px;font-size:20px;line-height:1.4;font-weight:800;}
+  .focus-body p{margin:0 0 14px;color:var(--muted);font-size:14px;}
+  .meta-line{display:flex;flex-wrap:wrap;gap:14px;font-size:12.5px;color:var(--muted);}
+  .focus-list{display:flex;flex-direction:column;gap:0;}
+  .flist-item{
+    padding:18px 0;border-bottom:1px solid var(--line);
+    display:grid;grid-template-columns:40px minmax(0,1fr);gap:14px;
+  }
+  .flist-item:first-child{padding-top:0;}
+  .flist-item:last-child{border-bottom:none;}
+  .flist-idx{
+    font-size:14px;font-weight:800;color:var(--red);
+    border:1px solid rgba(225,29,72,.28);border-radius:8px;
+    width:40px;height:40px;display:grid;place-items:center;
+  }
+  .flist-item h3{margin:0 0 6px;font-size:15.5px;line-height:1.5;font-weight:700;}
+  .flist-item p{margin:0 0 8px;font-size:13px;color:var(--muted);}
+  .fmeta{font-size:12px;color:#9a9aa4;display:flex;flex-wrap:wrap;gap:12px;}
+
+  /* 视频条目通用操作 */
+  .ops{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px;}
+  .op{
+    border:1px solid var(--line);background:#fff;color:var(--ink-2);
+    font-size:12.5px;padding:4px 12px;border-radius:999px;
+    display:inline-flex;align-items:center;gap:5px;transition:all .2s;
+  }
+  .op:hover{border-color:var(--red);color:var(--red);}
+  .op.active{background:rgba(225,29,72,.08);border-color:var(--red);color:var(--red);}
+
+  /* 视频两列卡片 */
+  .videos-two{
+    display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;
+  }
+  .vcard{
+    border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:#fff;
+    display:flex;flex-direction:column;
+    transition:transform .25s,box-shadow .25s;
+  }
+  .vcard:hover{transform:translateY(-4px);box-shadow:0 16px 34px rgba(20,20,23,.09);}
+  .vcard figure{margin:0;aspect-ratio:16/9;overflow:hidden;background:#111;position:relative;}
+  .vcard figure img{width:100%;height:100%;object-fit:cover;}
+  .vcard .vbody{padding:18px 20px 20px;display:flex;flex-direction:column;flex:1 1 auto;}
+  .vcard h3{margin:8px 0 8px;font-size:17px;line-height:1.45;font-weight:700;}
+  .vcard p{margin:0 0 12px;font-size:13.5px;color:var(--muted);}
+  .vcard .meta-line{margin-top:auto;}
+
+  /* 解析长文 */
+  .parse-grid{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(0,1fr);gap:36px;align-items:start;}
+  .parse-body h3{font-size:18px;margin:26px 0 10px;font-weight:800;}
+  .parse-body h3:first-child{margin-top:0;}
+  .parse-body p{margin:0 0 14px;color:#3a3a42;font-size:14.5px;}
+  .side-card{
+    border:1px solid var(--line);border-radius:var(--radius);padding:22px;background:#fff;
+  }
+  .side-card h3{margin:0 0 14px;font-size:16px;font-weight:800;}
+  .side-card ul{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:12px;}
+  .side-card li{font-size:13.5px;color:var(--muted);padding-left:18px;position:relative;}
+  .side-card li::before{
+    content:"";position:absolute;left:0;top:9px;width:6px;height:6px;border-radius:50%;background:var(--red);
+  }
+  .num-list{margin:0;padding:0;list-style:none;counter-reset:n;}
+  .num-list li{
+    counter-increment:n;font-size:13.5px;color:var(--muted);
+    padding-left:30px;position:relative;margin-bottom:12px;
+  }
+  .num-list li::before{
+    content:counter(n);position:absolute;left:0;top:1px;
+    width:20px;height:20px;border-radius:6px;background:var(--soft);
+    display:grid;place-items:center;font-size:11.5px;font-weight:800;color:var(--red);
+  }
+
+  /* 专题 */
+  .topic-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;}
+  .topic{
+    border:1px solid var(--line);border-radius:var(--radius);background:#fff;padding:22px;
+    display:flex;flex-direction:column;transition:border-color .2s,transform .25s;
+  }
+  .topic:hover{border-color:rgba(225,29,72,.45);transform:translateY(-3px);}
+  .topic .status{
+    align-self:flex-start;font-size:11.5px;font-weight:700;letter-spacing:.06em;
+    background:var(--ink);color:#fff;padding:3px 10px;border-radius:999px;margin-bottom:12px;
+  }
+  .topic .status.live{background:var(--red);}
+  .topic h3{margin:0 0 8px;font-size:17px;font-weight:800;line-height:1.4;}
+  .topic p{margin:0 0 14px;font-size:13.5px;color:var(--muted);}
+  .topic ol{margin:0 0 4px;padding-left:18px;font-size:13px;color:var(--ink-2);}
+  .topic ol li{margin-bottom:6px;}
+  .topic .upd{font-size:12px;color:#9a9aa4;margin-top:auto;padding-top:10px;border-top:1px dashed var(--line);}
+
+  /* 作者：双列简介 */
+  .authors-two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;}
+  .author{
+    border:1px solid var(--line);border-radius:var(--radius);padding:20px;background:#fff;
+    display:grid;grid-template-columns:64px minmax(0,1fr);gap:16px;
+    transition:box-shadow .25s,transform .25s;
+  }
+  .author:hover{box-shadow:0 14px 30px rgba(20,20,23,.08);transform:translateY(-3px);}
+  .avatar{
+    width:64px;height:64px;border-radius:50%;overflow:hidden;display:grid;place-items:center;
+    font-weight:800;font-size:22px;color:#fff;flex:0 0 auto;
+  }
+  .author h3{margin:0 0 4px;font-size:16px;font-weight:800;}
+  .author .field{font-size:12.5px;color:var(--red);font-weight:600;margin-bottom:6px;}
+  .author p{margin:0 0 10px;font-size:13px;color:var(--muted);}
+  .author .nums{display:flex;gap:14px;font-size:12px;color:#9a9aa4;flex-wrap:wrap;}
+  .author .nums b{color:var(--ink);}
+  .author-more{
+    margin-top:10px;border:none;background:none;color:var(--red);
+    font-size:12.5px;font-weight:700;padding:0;
+  }
+
+  /* 评论区：双列短评 + 评分摘要 */
+  .cmt-layout{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:26px;align-items:start;}
+  .cmt-two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;}
+  .cmt{
+    border:1px solid var(--line);border-radius:12px;background:#fff;padding:16px 18px;
+    font-size:13.5px;color:#3a3a42;
+  }
+  .cmt .ch{display:flex;align-items:center;gap:8px;margin-bottom:8px;}
+  .cmt .ch b{font-size:13px;font-weight:700;}
+  .cmt .ch span{font-size:11.5px;color:#9a9aa4;}
+  .cmt .stars{color:var(--red);font-size:11.5px;letter-spacing:.06em;margin-bottom:6px;}
+  .score-card{
+    border:1px solid var(--line);border-radius:var(--radius);padding:22px;background:var(--ink);color:#fff;
+  }
+  .score-card .big{font-size:44px;font-weight:800;line-height:1;}
+  .score-card .big small{font-size:14px;color:#9a9aa4;font-weight:500;}
+  .score-card .stars{color:#ff8fa3;margin:8px 0 16px;font-size:15px;letter-spacing:.1em;}
+  .bar-row{display:flex;align-items:center;gap:10px;font-size:12px;color:#b9b9c4;margin-bottom:8px;}
+  .bar{flex:1 1 auto;height:6px;border-radius:999px;background:rgba(255,255,255,.14);overflow:hidden;}
+  .bar i{display:block;height:100%;background:var(--red);border-radius:999px;}
+
+  /* 榜单/索引 */
+  .index-list{display:flex;flex-direction:column;border-top:1px solid var(--line);}
+  .index-row{
+    display:grid;grid-template-columns:46px minmax(0,1fr) 110px 86px;
+    gap:16px;align-items:center;padding:16px 0;border-bottom:1px solid var(--line);
+    font-size:14px;
+  }
+  .index-row .rk{font-weight:800;color:var(--red);font-size:15px;}
+  .index-row .tt{font-weight:600;line-height:1.5;}
+  .index-row .tt small{display:block;font-weight:400;color:var(--muted);font-size:12.5px;margin-top:2px;}
+  .index-row .au{font-size:12.5px;color:var(--muted);}
+  .index-row .pv{font-size:12.5px;color:#9a9aa4;text-align:right;}
+
+  /* FAQ */
+  .faq-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;}
+  details{
+    border:1px solid var(--line);border-radius:12px;background:#fff;padding:0 18px;
+    transition:border-color .2s;
+  }
+  details[open]{border-color:rgba(225,29,72,.4);}
+  summary{
+    list-style:none;cursor:pointer;padding:15px 0;font-size:14px;font-weight:700;
+    display:flex;align-items:center;justify-content:space-between;gap:12px;
+  }
+  summary::-webkit-details-marker{display:none;}
+  summary::after{content:"+";color:var(--red);font-weight:800;font-size:17px;line-height:1;}
+  details[open] summary::after{content:"−";}
+  details p{margin:0 0 16px;font-size:13.5px;color:var(--muted);}
+
+  /* 企业动态 */
+  .news-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;}
+  .news{
+    border-left:3px solid var(--red);background:#fff;border-radius:0 12px 12px 0;
+    padding:16px 18px;border-top:1px solid var(--line);
+    border-right:1px solid var(--line);border-bottom:1px solid var(--line);
+  }
+  .news time{font-size:12px;color:#9a9aa4;}
+  .news h3{margin:6px 0 6px;font-size:14.5px;font-weight:700;line-height:1.5;}
+  .news p{margin:0;font-size:13px;color:var(--muted);}
+
+  /* 合作墙 */
+  .partner-wall{
+    display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;
+  }
+  .partner{
+    border:1px dashed var(--line);border-radius:12px;padding:18px 14px;text-align:center;
+    font-size:13.5px;font-weight:700;color:var(--ink-2);background:#fff;
+    transition:border-color .2s,color .2s;
+  }
+  .partner:hover{border-color:var(--red);color:var(--red);}
+  .partner small{display:block;font-weight:400;color:#9a9aa4;font-size:11.5px;margin-top:4px;}
+
+  /* 投稿 */
+  .submit-band{
+    background:linear-gradient(120deg,#141417,#2b0d16 70%,#4a1022);
+    color:#fff;border-radius:18px;padding:32px 36px;
+    display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;
+  }
+  .submit-band h2{margin:0 0 8px;font-size:22px;font-weight:800;}
+  .submit-band p{margin:0;color:#c3c3cc;font-size:14px;max-width:560px;}
+
+  /* 页脚 */
+  footer{background:#0d0d10;color:#a9a9b4;padding:52px 0 26px;font-size:13.5px;}
+  .foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:30px;}
+  .foot-brand{display:flex;align-items:center;gap:10px;color:#fff;font-size:18px;font-weight:800;margin-bottom:12px;}
+  .foot-grid h4{color:#fff;font-size:14px;margin:0 0 12px;font-weight:700;}
+  .foot-grid ul{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:8px;}
+  .foot-grid a:hover{color:#fff;}
+  .foot-bottom{
+    margin-top:34px;padding-top:20px;border-top:1px solid rgba(255,255,255,.1);
+    display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:12.5px;color:#7c7c87;
+  }
+
+  /* 弹窗 / toast */
+  .modal-mask{
+    position:fixed;inset:0;background:rgba(9,9,12,.6);z-index:100;
+    display:none;align-items:center;justify-content:center;padding:20px;
+  }
+  .modal-mask.show{display:flex;}
+  .modal{
+    background:#fff;border-radius:16px;max-width:480px;width:100%;
+    padding:26px;position:relative;max-height:86vh;overflow:auto;
+  }
+  .modal h3{margin:0 0 10px;font-size:18px;font-weight:800;}
+  .modal p{font-size:13.5px;color:var(--muted);margin:0 0 14px;}
+  .modal .close{
+    position:absolute;right:14px;top:12px;border:none;background:none;font-size:20px;color:#9a9aa4;
+  }
+  .modal label{display:block;font-size:13px;font-weight:600;margin:12px 0 6px;}
+  .modal input,.modal textarea{
+    width:100%;border:1px solid var(--line);border-radius:10px;padding:9px 12px;
+    font-size:13.5px;font-family:inherit;outline:none;
+  }
+  .modal input:focus,.modal textarea:focus{border-color:var(--red);}
+  .toast{
+    position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);
+    background:var(--ink);color:#fff;font-size:13.5px;padding:11px 20px;border-radius:999px;
+    z-index:120;opacity:0;pointer-events:none;transition:all .3s;box-shadow:0 12px 30px rgba(0,0,0,.3);
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0);}
+  .to-top{
+    position:fixed;right:22px;bottom:26px;width:44px;height:44px;border-radius:50%;
+    background:var(--ink);color:#fff;border:none;font-size:16px;z-index:70;
+    opacity:0;pointer-events:none;transition:all .3s;
+  }
+  .to-top.show{opacity:1;pointer-events:auto;}
+  .to-top:hover{background:var(--red);}
+
+  @media (max-width:1000px){
+    .nav{display:none;}
+    .head-tools .search{display:none;}
+    .burger{display:inline-block;}
+    .focus-grid,.parse-grid,.cmt-layout{grid-template-columns:minmax(0,1fr);}
+    .topic-grid,.news-grid{grid-template-columns:repeat(2,minmax(0,1fr));}
+    .partner-wall{grid-template-columns:repeat(2,minmax(0,1fr));}
+    .foot-grid{grid-template-columns:1fr 1fr;}
+  }
+  @media (max-width:720px){
+    :root{--head-h:108px;}
+    .notice .wrap{min-height:38px;font-size:12.5px;}
+    .notice-date{display:none;}
+    .hero .wrap{padding:46px 0 42px;}
+    .hero-stats{grid-template-columns:1fr;gap:14px;max-width:none;}
+    .videos-two,.authors-two,.cmt-two,.faq-grid,.topic-grid,.news-grid{grid-template-columns:minmax(0,1fr);}
+    .index-row{grid-template-columns:32px minmax(0,1fr);}
+    .index-row .au,.index-row .pv{display:none;}
+    .foot-grid{grid-template-columns:1fr;}
+    .submit-band{padding:26px 22px;}
+    .sec{padding:46px 0;}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar" id="topbar">
+  <div class="notice">
+    <div class="wrap">
+      <span class="notice-tag">官方发布</span>
+      <p class="notice-track"><b>《灯火长街》第四集上线</b>　·　年度纪实专题「手艺之城」新增 3 部短片　·　创作者报名通道开放，12 月主题：冬夜里的光</p>
+      <span class="notice-date">2026 / 12 / 01</span>
+    </div>
+  </div>
+  <header>
+    <div class="wrap header-inner">
+      <a class="brand" href="#top">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="#fff"><path d="M8 5l11 7-11 7z"/></svg>
+        </span>
+        <span>琪棋影视<small>QIQI FILMS</small></span>
+      </a>
+      <nav class="nav" aria-label="主导航">
+        <a href="#focus">焦点</a>
+        <a href="#videos">视频</a>
+        <a href="#parse">品牌解析</a>
+        <a href="#topics">专题企划</a>
+        <a href="#authors">创作者</a>
+        <a href="#comments">口碑</a>
+        <a href="#faq">帮助</a>
+      </nav>
+      <div class="head-tools">
+        <div class="search">
+          <input id="searchInput" type="search" placeholder="搜索剧集 / 创作者" aria-label="站内搜索">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+        <button class="btn-ghost" type="button" id="submitTop">投稿</button>
+        <button class="burger" type="button" id="burger" aria-label="展开导航">☰</button>
+      </div>
+    </div>
+    <div class="mobile-nav" id="mobileNav">
+      <div class="wrap">
+        <a href="#focus">焦点内容</a>
+        <a href="#videos">热门视频</a>
+        <a href="#parse">品牌深度解析</a>
+        <a href="#topics">专题企划</a>
+        <a href="#authors">创作者矩阵</a>
+        <a href="#comments">用户口碑</a>
+        <a href="#ranking">热度榜单</a>
+        <a href="#faq">常见问题</a>
+      </div>
+    </div>
+  </header>
+</div>
+
+<div class="search-feedback" id="searchFeedback" role="status" aria-live="polite"></div>
+
+<!-- 首屏：全幅主视觉 + 浮动文字 -->
+<section class="hero" id="top">
+  <img class="hero-bg" alt="琪棋影视官方网站首屏主视觉：深夜剪辑室中播放的多屏影像与城市灯火" src="data:image/svg+xml;charset=UTF-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 760'%3E%3Cdefs%3E%3ClinearGradient id='g1' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23120b14'/%3E%3Cstop offset='.55' stop-color='%23240d18'/%3E%3Cstop offset='1' stop-color='%230b0b10'/%3E%3C/linearGradient%3E%3ClinearGradient id='g2' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%23ff5c78' stop-opacity='.9'/%3E%3Cstop offset='1' stop-color='%237f1027' stop-opacity='.15'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='1440' height='760' fill='url(%23g1)'/%3E%3Ccircle cx='1160' cy='180' r='240' fill='%23e11d48' opacity='.18'/%3E%3Ccircle cx='1260' cy='250' r='120' fill='%23ff8fa3' opacity='.12'/%3E%3Cg stroke='%23ffffff' stroke-opacity='.08'%3E%3Cpath d='M0 520h1440M0 600h1440M0 680h1440'/%3E%3Cpath d='M180 420v300M420 380v340M660 440v260M900 360v360M1140 420v300'/%3E%3C/g%3E%3Crect x='120' y='210' width='300' height='176' rx='10' fill='%231a1a22' stroke='%23ffffff' stroke-opacity='.14'/%3E%3Crect x='140' y='230' width='260' height='136' rx='6' fill='url(%23g2)'/%3E%3Cpath d='M252 274l44 24-44 24z' fill='%23ffffff' opacity='.85'/%3E%3Crect x='470' y='150' width='380' height='214' rx='12' fill='%23161620' stroke='%23ffffff' stroke-opacity='.16'/%3E%3Crect x='492' y='174' width='336' height='166' rx='6' fill='%23351a2a'/%3E%3Cg fill='%23ff8fa3' opacity='.7'%3E%3Crect x='520' y='250' width='24' height='56' rx='4'/%3E%3Crect x='556' y='228' width='24' height='78' rx='4'/%3E%3Crect x='592' y='268' width='24' height='38' rx='4'/%3E%3Crect x='628' y='210' width='24' height='96' rx='4'/%3E%3Crect x='664' y='246' width='24' height='60' rx='4'/%3E%3C/g%3E%3Cg fill='%23ffffff' opacity='.5'%3E%3Crect x='900' y='240' width='180' height='10' rx='5'/%3E%3Crect x='900' y='270' width='130' height='10' rx='5'/%3E%3Crect x='900' y='300' width='210' height='10' rx='5'/%3E%3Crect x='900' y='330' width='96' height='10' rx='5'/%3E%3C/g%3E%3Ccircle cx='330' cy='560' r='18' fill='%23e11d48'/%3E%3Ccircle cx='700' cy='600' r='12' fill='%23ff8fa3' opacity='.7'/%3E%3C/svg%3E">
+  <div class="hero-veil"></div>
+  <div class="wrap">
+    <span class="hero-kicker"><i></i>官方网站 · 原创正版高清影视平台</span>
+    <h1>琪棋影视在线观看<span class="accent">·</span>把真实的故事留在屏幕里</h1>
+    <p class="hero-lead">琪棋影视是一个以原创影像为核心的视频品牌与内容社区，专注剧集、纪录片、短片与创作幕后，为用户提供高清、正版的在线观看体验。</p>
+    <p class="hero-intro">作为持续运营的企业级影视平台，我们深耕真实叙事与垂直领域表达，把创作者、观众与品牌伙伴连接在同一片光影里。从一集短剧到一部年度纪录片，从投稿上传到上线播放，琪棋影视始终以品质与口碑为先，让每一次观看都值得信赖。</p>
+    <div class="hero-actions">
+      <button class="btn-primary" type="button" data-modal="submitModal">立即投稿上传</button>
+      <a class="btn-line" href="#videos">观看热门视频</a>
+      <a class="btn-line" href="#parse">了解品牌故事</a>
+    </div>
+    <div class="hero-stats">
+      <div><div class="num" data-count="18600">0<span>+</span></div><div class="lab">正版高清片库内容</div></div>
+      <div><div class="num" data-count="5200000">0<span>人</span></div><div class="lab">注册用户与社区观众</div></div>
+      <div><div class="num" data-count="1280">0<span>位</span></div><div class="lab">签约与入驻创作者</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 焦点内容 -->
+<section class="sec" id="focus">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>焦点内容 · 琪棋影视本周重点推荐</h2>
+      <p class="sec-sub">由官方编辑部与社区观众共同选出的精品内容，重点剧目配大幅主视觉，其余以文字索引呈现。</p>
+    </div>
+    <div class="focus-grid">
+      <article class="focus-main">
+        <div class="focus-figure">
+          <img alt="琪棋影视年度剧集《灯火长街》第四集封面：雨夜长街与暖色窗灯" src="data:image/svg+xml;charset=UTF-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 450'%3E%3Cdefs%3E%3ClinearGradient id='sky' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%2314111e'/%3E%3Cstop offset='1' stop-color='%23352a3a'/%3E%3C/linearGradient%3E%3ClinearGradient id='warm' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%23ffca7a'/%3E%3Cstop offset='1' stop-color='%23e1701d'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='800' height='450' fill='url(%23sky)'/%3E%3Cpath d='M0 300h140v150H0zM180 260h120v190H180zM340 310h100v140H340zM480 240h130v210H480zM650 290h150v160H650z' fill='%231a1620'/%3E%3Cg fill='url(%23warm)'%3E%3Crect x='28' y='330' width='34' height='42' rx='3'/%3E%3Crect x='86' y='352' width='30' height='36' rx='3'/%3E%3Crect x='208' y='300' width='36' height='44' rx='3'/%3E%3Crect x='256' y='330' width='30' height='40' rx='3'/%3E%3Crect x='368' y='348' width='34' height='38' rx='3'/%3E%3Crect x='516' y='288' width='38' height='48' rx='3'/%3E%3Crect x='570' y='322' width='30' height='40' rx='3'/%3E%3Crect x='690' y='330' width='36' height='44' rx='3'/%3E%3C/g%3E%3Cpath d='M0 400h800v50H0z' fill='%230d0b12'/%3E%3Cg stroke='%23ffca7a' stroke-opacity='.35' stroke-width='2'%3E%3Cpath d='M400 0v300M60 60h180M600 40h150'/%3E%3C/g%3E%3Ccircle cx='640' cy='90' r='42' fill='%23ffd9a0' opacity='.35'/%3E%3C/svg%3E">
+          <span class="play-badge">▶ 正片 46 分钟</span>
+        </div>
+        <div class="focus-body">
+          <div class="tag-row">
+            <span class="tag">原创剧集</span>
+            <span class="tag">城市叙事</span>
+            <span class="tag">高清正版</span>
+          </div>
+          <h3>《灯火长街》第四集：一间深夜还亮着灯的修表铺</h3>
+          <p>镜头跟着一位在长街修了三十年表的师傅，记录他从清晨开门到深夜收摊的全部过程。琪棋影视团队用三个月跟拍，把这间不足十平方米的小店拍成了一部关于时间与耐心的短片，上线三天播放量突破 120 万。</p>
+          <div class="meta-line">
+            <span>导演：洛川</span>
+            <span>播放 128.4 万</span>
+            <span>点赞 3.2 万</span>
+            <span>收藏 8600</span>
+          </div>
+          <div class="ops">
+            <button class="op" type="button" data-like>♡ 点赞 <b>32018</b></button>
+            <button class="op" type="button" data-fav>♡ 收藏</button>
+            <button class="op" type="button" data-copy>复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <div class="focus-list">
+        <div class="flist-item">
+          <span class="flist-idx">02</span>
+          <div>
+            <h3>纪录片《手艺之城》第三部：竹编师的三百道工序</h3>
+            <p>从选竹到上油，一位在地匠人用四十分钟讲清一门快要消失的手艺。琪棋影视官网同步上线高清完整版。</p>
+            <div class="fmeta"><span>作者：林间记录</span><span>播放 64.7 万</span><span>点赞 1.8 万</span></div>
+            <div class="ops">
+              <button class="op" type="button" data-like>♡ 点赞 <b>18042</b></button>
+              <button class="op" type="button" data-fav>♡ 收藏</button>
+            </div>
+          </div>
+        </div>
+        <div class="flist-item">
+          <span class="flist-idx">03</span>
+          <div>
+            <h3>短片《七分钟冬天》——把一场雪留在胶片里</h3>
+            <p>独立创作者用 16mm 胶片拍摄的冬日短片，画面颗粒感与城市雪夜结合，是本期社区投票最高的作品。</p>
+            <div class="fmeta"><span>作者：胶片小屋</span><span>播放 41.3 万</span><span>点赞 9800</span></div>
+            <div class="ops">
+              <button class="op" type="button" data-like>♡ 点赞 <b>9812</b></button>
+              <button class="op" type="button" data-fav>♡ 收藏</button>
+            </div>
+          </div>
+        </div>
+        <div class="flist-item">
+          <span class="flist-idx">04</span>
+          <div>
+            <h3>幕后特辑：一个镜头为什么要拍十七遍</h3>
+            <p>琪棋影视制作组公开《灯火长街》第四集的现场花絮，讲清正片与幕后之间的取舍与坚持。</p>
+            <div class="fmeta"><span>作者：琪棋官方制作组</span><span>播放 33.6 万</span><span>点赞 7600</span></div>
+            <div class="ops">
+              <button class="op" type="button" data-like>♡ 点赞 <b>7604</b></button>
+              <button class="op" type="button" data-fav>♡ 收藏</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 热门视频流：两列图文卡片 -->
+<section class="sec sec-soft" id="videos">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>热门视频 · 琪棋影视在线观看精选</h2>
+      <p class="sec-sub">两列图文卡片，重点条目配 16:9 缩略图，每条都包含标题、摘要、标签、作者与互动数据。</p>
+    </div>
+
+    <div class="videos-two" style="margin-bottom:24px;">
+      <article class="vcard">
+        <figure>
+          <img alt="城市探索视频封面：清晨六点的菜市场与骑车买菜的人" src="data:image/svg+xml;charset=UTF-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 450'%3E%3Cdefs%3E%3ClinearGradient id='m1' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23ffe6c8'/%3E%3Cstop offset='1' stop-color='%23f7b267'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='800' height='450' fill='url(%23m1)'/%3E%3Cg fill='%23b5651d' opacity='.75'%3E%3Ccircle cx='120' cy='360' r='38'/%3E%3Ccircle cx='150' cy='208' r='30'/%3E%3Ccircle cx='210' cy='340' r='26'/%3E%3Ccircle cx='290' cy='206' r='24'/%3E%3Ccircle cx='700' cy='350' r='34'/%3E%3C/g%3E%3Cg fill='%23fff8ef' opacity='.85'%3E%3Crect x='70' y='390' width='660' height='8' rx='4'/%3E%3C/g%3E%3Cg fill='%238a4b16' opacity='.55'%3E%3Crect x='380' y='150' width='220' height='140' rx='6'/%3E%3C/g%3E%3Ccircle cx='560' cy='110' r='52' fill='%23ffe9c9' opacity='.8'/%3E%3C/svg%3E">
+          <span class="play-badge">▶ 12:40</span>
+        </figure>
+        <div class="vbody">
+          <div class="tag-row"><span class="tag">城市探索</span><span class="tag">日常记录</span></div>
+          <h3>清晨六点的菜市场，是一座城市最诚实的样子</h3>
+          <p>跟拍三位摊主从进货到收摊的十二小时，记录一座城市醒来之前的呼吸节奏。</p>
+          <div class="meta-line"><span>作者：街角观察</span><span>播放 52.1 万</span><span>点赞 1.4 万</span></div>
+          <div class="ops">
+            <button class="op" type="button" data-like>♡ 点赞 <b>14026</b></button>
+            <button class="op" type="button" data-fav>♡ 收藏</button>
+            <button class="op" type="button" data-copy>复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="vcard">
+        <figure>
+          <img alt="教程干货视频封面：剪辑软件时间轴与红色波形轨道" src="data:image/svg+xml;charset=UTF-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 450'%3E%3Crect width='800' height='450' fill='%23141418'/%3E%3Cg stroke='%23ffffff' stroke-opacity='.1'%3E%3Cpath d='M0 90h800M0 180h800M0 270h800M0 360h800'/%3E%3C/g%3E%3Crect x='60' y='60' width='680' height='70' rx='8' fill='%23262630'/%3E%3Crect x='76' y='78' width='210' height='34' rx='5' fill='%23e11d48'/%3E%3Crect x='300' y='78' width='140' height='34' rx='5' fill='%234b4b58'/%3E%3Crect x='60' y='150' width='680' height='90' rx='8' fill='%23202028'/%3E%3Cg fill='%23ff8fa3'%3E%3Crect x='80' y='196' width='8' height='16'/%3E%3Crect x='96' y='184' width='8' height='40'/%3E%3Crect x='112' y='204' width='8' height='8'/%3E%3Crect x='128' y='176' width='8' height='56'/%3E%3Crect x='144' y='192' width='8' height='24'/%3E%3Crect x='160' y='180' width='8' height='48'/%3E%3Crect x='176' y='200' width='8' height='12'/%3E%3Crect x='192' y='186' width='8' height='36'/%3E%3C/g%3E%3Crect x='60' y='260' width='680' height='70' rx='8' fill='%23262630'/%3E%3Crect x='76' y='278' width='420' height='34' rx='5' fill='%23ff8fa3' opacity='.5'/%3E%3Crect x='60' y='350' width='680' height='50' rx='8' fill='%23202028'/%3E%3C/svg%3E">
+          <span class="play-badge">▶ 08:15</span>
+        </figure>
+        <div class="vbody">
+          <div class="tag-row"><span class="tag">教程干货</span><span class="tag">创作幕后</span></div>
+          <h3>三段式剪辑法：让一部短片在第七分钟留住观众</h3>
+          <p>琪棋影视制作组拆解真实成片，讲清开场钩子、中段推进与结尾落点的具体做法。</p>
+          <div class="meta-line"><span>作者：琪棋制作组</span><span>播放 46.8 万</span><span>点赞 1.1 万</span></div>
+          <div class="ops">
+            <button class="op" type="button" data-like>♡ 点赞 <b>11092</b></button>
+            <button class="op" type="button" data-fav>♡ 收藏</button>
+            <button class="op" type="button" data-copy>复制链接</button>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <div class="index-list">
+      <div class="index-row">
+        <span class="rk">05</span>
+        <div class="tt">夜骑三十公里，穿过整座城市的桥<small>户外活动 · 冷调夜色与自行车灯轨迹，记录一个人与一座城的午夜</small></div>
+        <span class="au">骑行者阿野</span>
+        <span class="pv">38.6 万播放</span>
+      </div>
+      <div class="index-row">
+        <span class="rk">06</span>
+        <div class="tt">一碗汤的十二小时：老字号面馆的一天<small>美食烹饪 · 从熬汤到收档，完整呈现后厨节奏与手艺细节</small></div>
+        <span class="au">灶台边的人</span>
+        <span class="pv">35.2 万播放</span>
+      </div>
+      <div class="index-row">
+        <span class="rk">07</span>
+        <div class="tt">人物访谈：拍了十二年纪录片的她，谈坚持与放弃<small>人物访谈 · 关于选题、资金与自我怀疑，一次坦诚的长对话</small></div>
+        <span class="au">琪棋会客厅</span>
+        <span class="pv">29.4 万播放</span>
+      </div>
+      <div class="index-row">
+        <span class="rk">08</span>
+        <div class="tt">旧衣改造计划：把一件衬衫变成三个手提袋<small>手作DIY · 可复用的四步改造流程，附材料清单与尺寸说明</small></div>
+        <span class="au">缝纫机旁</span>
+        <span class="pv">24.7 万播放</span>
+      </div>
+      <div class="index-row">
+        <span class="rk">09</span>
+        <div class="tt">城市里的猫：三十个投喂点与三十个故事<small>萌宠日常 · 社区志愿者视角，温柔记录流浪猫的日常动线</small></div>
+        <span class="au">巷口有猫</span>
+        <span class="pv">21.3 万播放</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 品牌深度解析 -->
+<section class="sec" id="parse">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>品牌深度解析 · 琪棋影视在线观看为什么值得信赖</h2>
+      <p class="sec-sub">从内容标准、创作者生态到观看体验，四个维度拆解琪棋影视官方网站的运营逻辑。</p>
+    </div>
+    <div class="parse-grid">
+      <div class="parse-body">
+        <h3>一、内容标准：把“正版高清”落到每一个镜头</h3>
+        <p>琪棋影视在线观看之所以被用户反复提起，首先来自内容标准的稳定。平台对上线内容实行三级审核：选题立项评估、成片技术审看、上线前字幕与版权复核。一部十分钟的短片，通常要经过至少两轮完整的画面与声音检查，确认分辨率、码率、字幕时轴与音画同步都达到平台要求后，才会出现在官网的正式片库中。对用户而言，这意味着打开琪棋影视在线观看时，看到的不是随手搬运的模糊片段，而是可以投屏到大屏幕上、依然清晰完整的正版内容。</p>
+        <p>技术之外，平台更在意内容本身的完成度。琪棋影视将“讲清楚一件事”作为基础门槛：短剧要有人物关系与情绪落点，纪录片要有可验证的现场细节，教程类内容要给出可以照着执行的具体步骤。正因为这条标准被执行得足够久，琪棋影视官网的精品内容才逐渐形成了自己的辨识度——观众在点开之前，就能大致预期自己会看到什么品质的东西。</p>
+
+        <h3>二、创作者生态：让新人有被看见的第一公里</h3>
+        <p>作为一个真正持续运营的内容社区，琪棋影视把大量资源投在“第一公里”上。新入驻创作者会获得一份清晰的成长路径：上传作品后，编辑部会给出针对性的修改建议，包括开场三秒的信息密度、转场节奏、封面文字的阅读层级等。表现稳定的创作者可以进入扶植计划，获得拍摄支持、联合出品机会与首页推荐位。这种机制并不复杂，但它解决了很多独立创作者最现实的问题——作品拍完之后，如何被真实的人看到。</p>
+        <p>琪棋影视在线观看的创作者矩阵如今覆盖城市记录、手艺、美食、户外、访谈、手作等多个垂直领域。平台不追求所有人拍同一种内容，而是鼓励创作者在自己熟悉的现场里持续深耕。正因为来源足够多元，琪棋影视的内容生态才保持了包容与成长的空间，也让“用户首选”这件事有了具体的内容支撑，而不是一句空话。</p>
+
+        <h3>三、观看体验：从搜索到播放的路径要短</h3>
+        <p>观看体验是琪棋影视在线观看被频繁搜索的关键词之一。官网在信息结构上做了不少减法：首页首屏直接给出焦点内容与入口按钮，视频条目统一展示标题、摘要、作者、播放与点赞数据，用户不必点进详情页就能判断是否值得看。站内搜索支持按标题、作者与标签匹配，输入后会即时反馈结果数量与最接近的条目，减少反复尝试的成本。播放页保留清晰、收藏、复制链接与投稿入口，让“看完之后想做点什么”有直接的出口。</p>
+        <p>在移动端，琪棋影视官网同样保持轻量。导航折叠、卡片单列、字号与行距的调整都围绕一个目标：让用户在通勤路上、在睡前十分钟，也能顺畅看完一支短片。平台还提供回到顶部、标签筛选与评分摘要等细节功能，这些设计并不炫技，却让长期使用变得舒服——这也是官方平台与临时聚合页面之间最容易被感知的差别。</p>
+
+        <h3>四、社区与责任：口碑来自一次次的真实互动</h3>
+        <p>琪棋影视在线观看的评论区并不追求热闹。平台鼓励具体、有依据的评价：哪一段镜头打动了你，哪一处剪辑让你出戏，哪一类主题希望看到更多。这样的评价对创作者有实际价值，对后来者也是可靠的参考。定期举行的主题征集、投票与挑战活动，把社区从“观看”推向“参与”，不少专题的选题正是来自评论区的高频讨论。与此同时，平台对搬运、盗版与误导性标题保持严格治理，这是对创作者劳动的尊重，也是企业社会责任的一部分。</p>
+        <p>从品牌故事的角度看，琪棋影视并不是一个急着扩张的平台。它更愿意把节奏放慢，把每一部作品打磨到位，把每一位创作者陪到能被看见的位置。这种“匠心”听起来朴素，但它在内容行业里极为稀缺。当用户说琪棋影视值得信赖时，说的其实是这些年里一次次没有让人失望的观看体验——这正是官方网站持续运营、口碑累积的真实来源。</p>
+      </div>
+
+      <aside class="side-card">
+        <h3>四项核心指标</h3>
+        <ul>
+          <li>片库正版高清内容 18,600+ 部，覆盖剧集、纪录片、短片与幕后</li>
+          <li>签约与入驻创作者 1,280 位，垂直领域覆盖 20 余类</li>
+          <li>月均播放 6,400 万次，移动端占比约七成</li>
+          <li>用户综合评分 4.8 / 5，评价样本超过 12 万条</li>
+        </ul>
+        <h3 style="margin-top:22px;">琪棋影视的四条原则</h3>
+        <ol class="num-list">
+          <li>内容先于流量，完成度不够的作品不上首页</li>
+          <li>创作者优先，收益与曝光向持续耕耘者倾斜</li>
+          <li>技术为观看服务，清晰与稳定高于视觉炫技</li>
+          <li>社区真实互动，拒绝搬运与误导性标题</li>
+        </ol>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- 专题企划 -->
+<section class="sec sec-soft" id="topics">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>专题企划 · 琪棋影视官方年度策划</h2>
+      <p class="sec-sub">围绕城市、手艺与人的主题企划，每个专题包含明确的更新状态与三条内容条目。</p>
+    </div>
+    <div class="topic-grid">
+      <article class="topic">
+        <span class="status live">持续更新中</span>
+        <h3>专题一：手艺之城</h3>
+        <p>走访十二座城市的传统手艺人，记录一门手艺在当下的真实处境与传承方式。</p>
+        <ol>
+          <li>竹编师的三百道工序</li>
+          <li>修表铺与三十年的时间</li>
+          <li>最后一代手工制伞人</li>
+        </ol>
+        <span class="upd">已上线 9 集 · 本季更新至第 9 集</span>
+      </article>
+      <article class="topic">
+        <span class="status">即将上线</span>
+        <h3>专题二：冬夜里的光</h3>
+        <p>十二月主题征集，面向所有创作者征集关于冬夜、灯光与陪伴的短片与随笔。</p>
+        <ol>
+          <li>征集说明与拍摄指南</li>
+          <li>往期入选作品回顾</li>
+          <li>创作者线上分享会</li>
+        </ol>
+        <span class="upd">报名截止 12 月 20 日 · 官方发布</span>
+      </article>
+      <article class="topic">
+        <span class="status live">已完结</span>
+        <h3>专题三：一间店的一天</h3>
+        <p>以“一天”为单位，完整记录一家小店从开门到打烊的全部时间。</p>
+        <ol>
+          <li>面馆：从熬汤开始的清晨</li>
+          <li>书店：下午三点的安静时刻</li>
+          <li>修车摊：街角的临时会客厅</li>
+        </ol>
+        <span class="upd">全 6 集已完结 · 可完整观看</span>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 创作者矩阵：双列简介 -->
+<section class="sec" id="authors">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>创作者矩阵 · 琪棋影视的原创力量</h2>
+      <p class="sec-sub">双列简介呈现四位长期合作的创作者，点击“查看资料”可展开完整档案。</p>
+    </div>
+    <div class="authors-two">
+      <article class="author">
+        <div class="avatar" style="background:linear-gradient(135deg,#e11d48,#7f1027);">洛</div>
+        <div>
+          <h3>洛川</h3>
+          <div class="field">擅长领域：城市叙事 / 原创剧集</div>
+          <p>纪录片导演，长期跟拍城市中的普通职业者。习惯用长镜头和自然光，作品节奏克制，近年在琪棋影视连载《灯火长街》系列，强调现场感与人物自己的说话方式。</p>
+          <div class="nums"><span>作品 <b>46</b></span><span>粉丝 <b>32.6 万</b></span></div>
+          <button class="author-more" type="button" data-author="洛川|城市叙事 / 原创剧集|导演，代表作《灯火长街》系列、《一间店的一天》。拍摄时坚持现场收音，希望观众听见真实的环境声与人物语气，而不是被配乐牵着走。">查看资料</button>
+        </div>
+      </article>
+      <article class="author">
+        <div class="avatar" style="background:linear-gradient(135deg,#2b4b7f,#0f2547);">林</div>
+        <div>
+          <h3>林间记录</h3>
+          <div class="field">擅长领域：手艺 / 在地文化</div>
+          <p>常年在乡镇与山间行走，专注记录传统手艺与地方生活。拍摄前习惯先与手艺人相处数日，等对方习惯镜头后再开拍，因此画面里少有表演感，更多是真实的工作日常。</p>
+          <div class="nums"><span>作品 <b>58</b></span><span>粉丝 <b>27.4 万</b></span></div>
+          <button class="author-more" type="button" data-author="林间记录|手艺 / 在地文化|独立记录者，代表作《手艺之城》系列。相信手艺的价值不只在成品，也在那些反复、枯燥却必要的工序里，希望用影像把它们留下来。">查看资料</button>
+        </div>
+      </article>
+      <article class="author">
+        <div class="avatar" style="background:linear-gradient(135deg,#b5651d,#6e3a0c);">灶</div>
+        <div>
+          <h3>灶台边的人</h3>
+          <div class="field">擅长领域：美食烹饪 / 后厨纪实</div>
+          <p>前餐厅后厨从业者，转做美食影像。擅长在有限空间里拍出秩序感，讲解配料与火候时极为具体，视频常被观众当作可执行的烹饪参考，评论区常见复刻作业。</p>
+          <div class="nums"><span>作品 <b>72</b></span><span>粉丝 <b>41.2 万</b></span></div>
+          <button class="author-more" type="button" data-author="灶台边的人|美食烹饪 / 后厨纪实|曾在后厨工作八年，现专注美食影像创作。坚持每个步骤都给出可量化的参考，希望观众看完能真的做出一碗好汤，而不只是觉得好看。">查看资料</button>
+        </div>
+      </article>
+      <article class="author">
+        <div class="avatar" style="background:linear-gradient(135deg,#2f6b4f,#123c2a);">野</div>
+        <div>
+          <h3>骑行者阿野</h3>
+          <div class="field">擅长领域：户外活动 / 城市探索</div>
+          <p>夜骑爱好者，用自行车轮丈量城市。作品多为运动相机与手持镜头组合，注重路线、装备与安全提示，视频结尾常附路线图与补给点说明，被社区称为实用的夜骑攻略。</p>
+          <div class="nums"><span>作品 <b>39</b></span><span>粉丝 <b>18.9 万</b></span></div>
+          <button class="author-more" type="button" data-author="骑行者阿野|户外活动 / 城市探索|夜骑内容创作者，累计骑行里程超过两万公里。希望用镜头证明城市在夜里同样值得慢慢看，也提醒每位观众把安全放在速度之前。">查看资料</button>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 口碑：双列短评 + 评分摘要 -->
+<section class="sec sec-soft" id="comments">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>用户口碑 · 他们这样评价琪棋影视在线观看</h2>
+      <p class="sec-sub">来自真实观看行为的评价摘要，长度与关注维度各不相同。</p>
+    </div>
+    <div class="cmt-layout">
+      <div class="cmt-two">
+        <div class="cmt">
+          <div class="ch"><b>南窗</b><span>2 小时前</span></div>
+          <div class="stars">★★★★★</div>
+          看完《灯火长街》第四集，最打动我的是修表师傅说话时的停顿。平台没有把这段剪短，反而留住了那种缓慢，这在现在的短视频里很少见。
+        </div>
+        <div class="cmt">
+          <div class="ch"><b>半夏</b><span>5 小时前</span></div>
+          <div class="stars">★★★★☆</div>
+          搜索很好用，输入“手艺”直接给出结果数量，省了来回翻页。唯一希望收藏夹能按专题分组。
+        </div>
+        <div class="cmt">
+          <div class="ch"><b>老周不加班</b><span>今天 09:12</span></div>
+          <div class="stars">★★★★★</div>
+          《手艺之城》我从第一期追到现在，竹编那集看了两遍。琪棋影视官网的清晰度确实稳定，投屏到电视上也没糊。
+        </div>
+        <div class="cmt">
+          <div class="ch"><b>一只橘</b><span>昨天 22:40</span></div>
+          <div class="stars">★★★★☆</div>
+          教程类内容很实在，三段式剪辑法那期我照着改了自己的片子，完播率有提升。要是能配套给出时间轴模板就更好了。
+        </div>
+        <div class="cmt">
+          <div class="ch"><b>青禾</b><span>昨天 19:05</span></div>
+          <div class="stars">★★★★★</div>
+          作为一个刚上传第一支短片的创作者，收到了编辑部的修改建议，很具体，不是客套话。这一点让我愿意继续在这里更新。
+        </div>
+        <div class="cmt">
+          <div class="ch"><b>慢半拍</b><span>11 月 29 日</span></div>
+          <div class="stars">★★★★☆</div>
+          夜骑那期路线讲得很清楚，跟着骑了一次，补给点标注准确。缺点是夜间画面有点暗，希望后续能出更亮的版本。
+        </div>
+        <div class="cmt">
+          <div class="ch"><b>阿穗</b><span>11 月 28 日</span></div>
+          <div class="stars">★★★★★</div>
+          评论区的讨论质量比预期高，大家会认真说哪一段好、哪一段出戏，而不是刷无意义的短句。这种社区氛围很难得。
+        </div>
+        <div class="cmt">
+          <div class="ch"><b>木木夕</b><span>11 月 27 日</span></div>
+          <div class="stars">★★★★☆</div>
+          专题企划的分类很清楚，想按主题顺着看很方便。希望“一间店的一天”能再拍几家不同类型的店。
+        </div>
+      </div>
+      <aside class="score-card">
+        <div class="big">4.8<small> / 5</small></div>
+        <div class="stars">★★★★★</div>
+        <div class="bar-row"><span>内容质量</span><span class="bar"><i style="width:96%"></i></span><span>96%</span></div>
+        <div class="bar-row"><span>观看流畅</span><span class="bar"><i style="width:94%"></i></span><span>94%</span></div>
+        <div class="bar-row"><span>创作者支持</span><span class="bar"><i style="width:92%"></i></span><span>92%</span></div>
+        <div class="bar-row"><span>社区氛围</span><span class="bar"><i style="width:90%"></i></span><span>90%</span></div>
+        <p style="font-size:12.5px;color:#9a9aa4;margin:18px 0 0;">样本来自 12 万条以上真实评价，覆盖剧集、纪录片、教程与社区互动四个维度。</p>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- 热度榜单 -->
+<section class="sec" id="ranking">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>热度榜单 · 琪棋影视本周口碑与播放排行</h2>
+      <p class="sec-sub">综合播放、点赞、收藏与评论活跃度计算，每周一更新。</p>
+    </div>
+    <div class="index-list">
+      <div class="index-row">
+        <span class="rk">01</span>
+        <div class="tt">《灯火长街》第四集：一间深夜还亮着灯的修表铺<small>原创剧集 · 本周播放与口碑双榜第一</small></div>
+        <span class="au">洛川</span>
+        <span class="pv">128.4 万</span>
+      </div>
+      <div class="index-row">
+        <span class="rk">02</span>
+        <div class="tt">《手艺之城》：竹编师的三百道工序<small>纪录片 · 收藏率本周最高</small></div>
+        <span class="au">林间记录</span>
+        <span class="pv">64.7 万</span>
+      </div>
+      <div class="index-row">
+        <span class="rk">03</span>
+        <div class="tt">清晨六点的菜市场，是一座城市最诚实的样子<small>城市探索 · 评论互动活跃</small></div>
+        <span class="au">街角观察</span>
+        <span class="pv">52.1 万</span>
+      </div>
+      <div class="index-row">
+        <span class="rk">04</span>
+        <div class="tt">三段式剪辑法：让一部短片在第七分钟留住观众<small>教程干货 · 新人创作者转发最多</small></div>
+        <span class="au">琪棋制作组</span>
+        <span class="pv">46.8 万</span>
+      </div>
+      <div class="index-row">
+        <span class="rk">05</span>
+        <div class="tt">一碗汤的十二小时：老字号面馆的一天<small>美食烹饪 · 复刻作业最多</small></div>
+        <span class="au">灶台边的人</span>
+        <span class="pv">35.2 万</span>
+      </div>
+      <div class="index-row">
+        <span class="rk">06</span>
+        <div class="tt">夜骑三十公里，穿过整座城市的桥<small>户外活动 · 新人榜上升最快</small></div>
+        <span class="au">骑行者阿野</span>
+        <span class="pv">38.6 万</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ + 合作 + 动态 -->
+<section class="sec sec-soft" id="faq">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>帮助与动态 · 关于琪棋影视在线观看的常见问题</h2>
+      <p class="sec-sub">观看、投稿、版权与合作相关说明，点击问题即可展开。</p>
+    </div>
+
+    <div class="faq-grid" style="margin-bottom:40px;">
+      <details>
+        <summary>琪棋影视在线观看需要付费吗？</summary>
+        <p>官网提供大量免费观看的正版高清内容，部分新上线剧集与独家纪录片采用会员优先观看的方式，普通用户可在上线一段时间后免费观看，具体以页面标注为准。</p>
+      </details>
+      <details>
+        <summary>如何判断内容是否为官方正版？</summary>
+        <p>所有官方内容均标注“琪棋影视官方制作组”或已签约创作者信息，并附版权说明。平台不提供搬运与未经授权的内容，若发现疑似盗版条目，可通过反馈入口举报。</p>
+      </details>
+      <details>
+        <summary>投稿需要满足什么条件？</summary>
+        <p>作品需为原创或拥有完整授权，画面清晰、音画同步，时长建议 3 分钟以上。首次投稿可在投稿入口填写作品信息与创作说明，编辑部通常会在五个工作日内给出反馈。</p>
+      </details>
+      <details>
+        <summary>投稿后多久能看到审核结果？</summary>
+        <p>一般五个工作日内会有结果。若作品需要修改，编辑部会附上具体建议；通过审核的作品会进入排期，上线前会通过站内通知告知具体时间。</p>
+      </details>
+      <details>
+        <summary>可以在电视或投屏观看吗？</summary>
+        <p>支持主流投屏方式。页面上线内容均为高清版本，投屏时建议使用稳定网络，以获得更流畅的观看体验。</p>
+      </details>
+      <details>
+        <summary>平台如何处理版权投诉？</summary>
+        <p>官网设有版权投诉通道，收到有效投诉后将第一时间核查并处理相关内容。平台对侵权行为零容忍，这也是保护创作者与观众权益的基础。</p>
+      </details>
+      <details>
+        <summary>专题企划可以报名参与吗？</summary>
+        <p>可以。每个专题上线时会开放报名入口，创作者按要求提交选题与样片即可。入选作品将获得首页推荐与联合出品机会。</p>
+      </details>
+      <details>
+        <summary>如何联系琪棋影视官方？</summary>
+        <p>可通过页面底部的合作邮箱与投稿入口联系。企业合作、媒体采访与内容授权请注明主题，我们会在三个工作日内回复。</p>
+      </details>
+    </div>
+
+    <div class="sec-head" style="margin-bottom:20px;">
+      <h2 style="font-size:20px;">企业动态 · 官方发布</h2>
+    </div>
+    <div class="news-grid" style="margin-bottom:40px;">
+      <article class="news">
+        <time>2026 / 11 / 28</time>
+        <h3>《灯火长街》第四集上线，同步开放幕后特辑</h3>
+        <p>本集延续城市叙事线索，幕后特辑同步上线琪棋影视官网。</p>
+      </article>
+      <article class="news">
+        <time>2026 / 11 / 24</time>
+        <h3>十二月主题征集「冬夜里的光」正式启动</h3>
+        <p>面向所有创作者征集冬夜主题短片与随笔，报名截止 12 月 20 日。</p>
+      </article>
+      <article class="news">
+        <time>2026 / 11 / 18</time>
+        <h3>创作者扶植计划第三期公布入选名单</h3>
+        <p>本期共 24 位创作者入选，将获得拍摄支持与首页推荐资源。</p>
+      </article>
+    </div>
+
+    <div class="sec-head" style="margin-bottom:20px;">
+      <h2 style="font-size:20px;">合作品牌 · 内容伙伴</h2>
+    </div>
+    <div class="partner-wall">
+      <div class="partner">城市影像馆<small>联合展映伙伴</small></div>
+      <div class="partner">手艺保护计划<small>公益内容合作</small></div>
+      <div class="partner">青禾放映室<small>线下观影空间</small></div>
+      <div class="partner">胶片小屋<small>器材与技术支持</small></div>
+    </div>
+  </div>
+</section>
+
+<!-- 投稿 CTA -->
+<section class="sec" id="submit">
+  <div class="wrap">
+    <div class="submit-band">
+      <div>
+        <h2>把你的作品上传到琪棋影视</h2>
+        <p>无论是一部十分钟的短片，还是一段完整的日常记录，只要你愿意认真讲清楚一件事，琪棋影视都愿意给它一个被看见的位置。官方编辑部提供修改建议与上线排期。</p>
+      </div>
+      <div style="display:flex;gap:12px;flex-wrap:wrap;">
+        <button class="btn-primary" type="button" data-modal="submitModal">立即投稿</button>
+        <button class="btn-line" type="button" data-modal="contactModal">合作咨询</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="#fff"><path d="M8 5l11 7-11 7z"/></svg>
+          </span>
+          琪棋影视
+        </div>
+        <p style="max-width:300px;margin:0 0 12px;color:#8d8d97;">琪棋影视官方网站，专注原创正版高清影视内容与创作者社区，持续运营，用户至上。</p>
+        <p style="margin:0;color:#7c7c87;">合作邮箱：hello@qiqifilms.example</p>
+      </div>
+      <div>
+        <h4>内容</h4>
+        <ul>
+          <li><a href="#focus">焦点内容</a></li>
+          <li><a href="#videos">热门视频</a></li>
+          <li><a href="#topics">专题企划</a></li>
+          <li><a href="#ranking">热度榜单</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于</h4>
+        <ul>
+          <li><a href="#parse">品牌解析</a></li>
+          <li><a href="#authors">创作者矩阵</a></li>
+          <li><a href="#faq">帮助中心</a></li>
+          <li><a href="#comments">用户口碑</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>参与</h4>
+        <ul>
+          <li><a href="#submit">投稿上传</a></li>
+          <li><a href="#faq">版权说明</a></li>
+          <li><a href="#faq">合作洽谈</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>琪棋影视官方网站 · 版权所有 · 持续运营中</span>
+      <span>备案号：虚构演示备案 2026-000000 号 · 本页内容为品牌展示示例</span>
+    </div>
+  </div>
+</footer>
+
+<!-- 弹窗 -->
+<div class="modal-mask" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal">
+    <button class="close" type="button" data-close aria-label="关闭">×</button>
+    <h3 id="submitTitle">投稿上传</h3>
+    <p>填写基本信息，编辑部将在五个工作日内通过站内通知回复。</p>
+    <label for="subName">创作者昵称</label>
+    <input id="subName" type="text" placeholder="例如：街角观察">
+    <label for="subTitle">作品标题</label>
+    <input id="subTitle" type="text" placeholder="例如：清晨六点的菜市场">
+    <label for="subDesc">创作说明</label>
+    <textarea id="subDesc" rows="3" placeholder="简要说明选题、拍摄方式与完成度"></textarea>
+    <button class="btn-primary" type="button" style="margin-top:16px;width:100%;" data-toast="投稿信息已记录，编辑部将尽快联系你">提交投稿</button>
+  </div>
+</div>
+
+<div class="modal-mask" id="contactModal" role="dialog" aria-modal="true" aria-labelledby="contactTitle">
+  <div class="modal">
+    <button class="close" type="button" data-close aria-label="关闭">×</button>
+    <h3 id="contactTitle">合作咨询</h3>
+    <p>企业合作、内容授权与媒体采访，请留下联系方式。</p>
+    <label for="coName">机构名称</label>
+    <input id="coName" type="text" placeholder="请输入机构名称">
+    <label for="coMail">联系邮箱</label>
+    <input id="coMail" type="email" placeholder="name@example.com">
+    <label for="coMsg">合作说明</label>
+    <textarea id="coMsg" rows="3" placeholder="请简要说明合作方向"></textarea>
+    <button class="btn-primary" type="button" style="margin-top:16px;width:100%;" data-toast="合作信息已提交，感谢关注琪棋影视">提交信息</button>
+  </div>
+</div>
+
+<div class="modal-mask" id="authorModal" role="dialog" aria-modal="true" aria-labelledby="authorTitle">
+  <div class="modal">
+    <button class="close" type="button" data-close aria-label="关闭">×</button>
+    <h3 id="authorTitle">创作者资料</h3>
+    <p id="authorBody"></p>
+    <button class="btn-line" type="button" data-close style="border-color:var(--line);color:var(--ink);">关闭</button>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var mobileNav = document.getElementById('mobileNav');
+  burger.addEventListener('click', function(){
+    mobileNav.classList.toggle('open');
+  });
+  mobileNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){ mobileNav.classList.remove('open'); });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 搜索反馈 */
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var feedback = document.getElementById('searchFeedback');
+  var titles = Array.prototype.map.call(
+    document.querySelectorAll('.focus-body h3, .vcard h3, .topic h3, .author h3, .index-row .tt'),
+    function(el){ return el.textContent.replace(/\s+/g,' ').trim(); }
+  );
+  function doSearch(){
+    var q = searchInput.value.trim();
+    if(!q){
+      feedback.textContent = '请输入剧集、创作者或标签关键词';
+    }else{
+      var hits = titles.filter(function(t){ return t.indexOf(q) !== -1; });
+      if(hits.length){
+        feedback.textContent = '找到 ' + hits.length + ' 条相关内容，最近一条：' + hits[0].slice(0,22);
+      }else{
+        feedback.textContent = '暂无“' + q + '”的直接结果，可尝试“手艺”“城市”或创作者昵称';
+      }
+    }
+    feedback.classList.add('show');
+    clearTimeout(feedback._t);
+    feedback._t = setTimeout(function(){ feedback.classList.remove('show'); }, 2800);
+  }
+  searchBtn.addEventListener('click', doSearch);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+
+  /* 点赞 +1 / 取消 */
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var b = btn.querySelector('b');
+      var n = parseInt(b.textContent, 10) || 0;
+      if(btn.classList.contains('active')){
+        btn.classList.remove('active');
+        btn.firstChild.nodeValue = '♡ 点赞 ';
+        b.textContent = n - 1;
+      }else{
+        btn.classList.add('active');
+        btn.firstChild.nodeValue = '♥ 已赞 ';
+        b.textContent = n + 1;
+        showToast('已点赞，感谢支持原创内容');
+      }
+    });
+  });
+
+  /* 收藏切换 */
+  document.querySelectorAll('[data-fav]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('active');
+      btn.textContent = on ? '♥ 已收藏' : '♡ 收藏';
+      showToast(on ? '已加入收藏，可稍后观看' : '已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('[data-copy]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var link = '琪棋影视在线观看 · 标题：' +
+        (btn.closest('article, .flist-item') ? btn.closest('article, .flist-item').querySelector('h3').textContent.trim() : '热门视频');
+      function done(){ showToast('链接已复制，可分享给朋友'); }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(done).catch(function(){ showToast('复制失败，请手动选择文本'); });
+      }else{
+        showToast('已生成分享提示：' + link.slice(0,18) + '…');
+      }
+    });
+  });
+
+  /* 弹窗 */
+  var masks = document.querySelectorAll('.modal-mask');
+  function closeAll(){
+    masks.forEach(function(m){ m.classList.remove('show'); });
+  }
+  document.querySelectorAll('[data-modal]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var id = btn.getAttribute('data-modal');
+      closeAll();
+      var m = document.getElementById(id);
+      if(m){ m.classList.add('show'); }
+    });
+  });
+  var submitTop = document.getElementById('submitTop');
+  if(submitTop){
+    submitTop.addEventListener('click', function(){
+      closeAll();
+      document.getElementById('submitModal').classList.add('show');
+    });
+  }
+  masks.forEach(function(m){
+    m.addEventListener('click', function(e){
+      if(e.target === m){ closeAll(); }
+    });
+  });
+  document.querySelectorAll('[data-close]').forEach(function(b){
+    b.addEventListener('click', closeAll);
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){ closeAll(); }
+  });
+
+  /* 作者资料弹窗 */
+  document.querySelectorAll('[data-author]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var parts = btn.getAttribute('data-author').split('|');
+      document.getElementById('authorTitle').textContent = parts[0] + ' · 创作者资料';
+      document.getElementById('authorBody').textContent =
+        '擅长领域：' + parts[1] + '。' + (parts[2] || '');
+      closeAll();
+      document.getElementById('authorModal').classList.add('show');
+    });
+  });
+
+  /* 弹窗内提交反馈 */
+  document.querySelectorAll('[data-toast]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      showToast(btn.getAttribute('data-toast'));
+      closeAll();
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 620){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, { passive:true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top:0, behavior:'smooth' });
+  });
+
+  /* 首屏数字滚动 */
+  var counted = false;
+  function runCount(){
+    if(counted) return;
+    counted = true;
+    document.querySelectorAll('[data-count]').forEach(function(el){
+      var target = parseInt(el.getAttribute('data-count'), 10) || 0;
+      var suffix = el.querySelector('span') ? el.querySelector('span').outerHTML : '';
+      var start = null, dur = 1100;
+      function step(ts){
+        if(!start) start = ts;
+        var p = Math.min((ts - start) / dur, 1);
+        var eased = 1 - Math.pow(1 - p, 3);
+        var v = Math.round(target * eased);
+        el.innerHTML = v.toLocaleString('en-US') + suffix;
+        if(p < 1) requestAnimationFrame(step);
+      }
+      requestAnimationFrame(step);
+    });
+  }
+  if('IntersectionObserver' in window){
+    var heroStats = document.querySelector('.hero-stats');
+    new IntersectionObserver(function(entries, obs){
+      entries.forEach(function(en){
+        if(en.isIntersecting){ runCount(); obs.disconnect(); }
+      });
+    }, { threshold:0.3 }).observe(heroStats);
+  }else{
+    runCount();
+  }
+})();
+</script>
+</body>
+  </html>
